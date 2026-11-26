@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm [Arham Ismail] 👋
+**Web & ASP.NET MVC Developer**
 
-<!--
-**arhamismail105-ctrl/arhamismail105-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build responsive websites, clean user interfaces, and database-driven web applications using HTML, CSS, Bootstrap, JavaScript, and ASP.NET MVC.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack
+- **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript (ES6+)
+- **Backend:** C#, ASP.NET MVC (.NET Framework), Entity Framework
+- **Database & Tools:** SQL Server, Git, GitHub, Visual Studio, VS Code
+
+---
+
+#### 📫 Connect With Me
+- **Email:** arhamismail105@gmail.com
